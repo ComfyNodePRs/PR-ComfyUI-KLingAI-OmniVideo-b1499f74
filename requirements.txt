@@ -1,0 +1,6 @@
+oss2
+requests
+pyjwt
+imageio[ffmpeg]
+numpy
+torch
